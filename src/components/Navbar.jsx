@@ -16,6 +16,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { usePathname } from "next/navigation";
+import post from "@/data/blog";
 
 const productMenu = [
   {
@@ -64,12 +65,14 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
   const pathName = usePathname();
+  const isBlogArticle = pathName === post.path;
 
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "About Us", href: "/about" },
     { name: "Products", href: "/products" },
     { name: "Testimonial", href: "/#testimonial" },
+    { name: "Blog", href: "/blog" },
     { name: "Contact Us", href: "/contact" },
   ];
 
@@ -165,7 +168,7 @@ export default function Header() {
           <div className="hidden items-center gap-10 lg:flex xl:gap-12">
             {navLinks.map((item) => {
               const isActive =
-                item.href === "/" ? pathName === "/" : pathName === item.href;
+                pathName === item.href || (item.href === "/blog" && isBlogArticle);
 
               if (item.name === "Products") {
                 const isProductsActive = pathName.startsWith("/products");
@@ -373,9 +376,7 @@ export default function Header() {
               <div className="flex flex-col gap-1">
                 {navLinks.map((item) => {
                   const isActive =
-                    item.href === "/"
-                      ? pathName === "/"
-                      : pathName === item.href;
+                    pathName === item.href || (item.href === "/blog" && isBlogArticle);
 
                   if (item.name === "Products") {
                     const isProductsActive = pathName.startsWith("/products");
