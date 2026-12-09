@@ -1,9 +1,9 @@
 import KitchenSinksOverview from "@/sections/KitchenSinksOverview";
 
 export const metadata = {
-  title: "Best Kitchen Sink Manufacturer in Delhi NCR - Monfort Kitchen Sinks",
+  title: "Kitchen Sinks Manufacturer in Delhi | Monfort",
   description:
-    "Looking for the best kitchen sink manufacturer in Delhi? Explore Monfort Kitchen Sinks' Indian sink range in multiple sizes and designs. Contact us today!",
+    "Buy Indian, handmade, waterfall, premium handmade and quartz kitchen sinks direct from the manufacturer. Single and double bowl, many sizes and finishes.",
   keywords: [
     "kitchen sink manufacturer",
     "Kitchen Sink Manufacturer in Delhi NCR",
